@@ -10,6 +10,11 @@ parts:
     chapters:
     - file: content/overview.md
     - file: content/overview/overview.md      
+    - file: content/overview/rubric.md
+      sections:
+      - file: content/overview/rubric2.md
+      - file: content/overview/rubric3.md
+      - file: content/overview/rubric4.md
     - file: content/overview/how2use.md
     - file: content/overview/static_exect.md
     - file: content/overview/terms.md
@@ -17,15 +22,6 @@ parts:
     - file: content/overview/allometry.md
     - file: subrepos/overview/qob-notebooks/scale-models.ipynb
     - file: content/overview/nondim-numbers.md
-    #- file: content/overview.md      
-    #sections:
-    #- file: content/OSYMindex.ipynb
-    #- file: content/overview/how-to-use/README.md      
-      #- file: subrepos/qlb-notebooks/example.ipynb
-      #- file: content/overview/scale-models/README.md      
-      #- file: subrepos/qlb-notebooks/scale-models.ipynb
-      #- file: subrepos/qlb-notebooks/nondim-numbers.ipynb
-      #- file: subrepos/qlb-notebooks/ReynoldsSphere.ipynb 
   - caption: Biomechanics
     numbered: true
     chapters:

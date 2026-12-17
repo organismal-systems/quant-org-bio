@@ -18,7 +18,8 @@ This section provides worksheets to address questions like:
 
 3. The third section focuses specifically on fluxes of conserved quantities such as nutrients, oxygen and waste products as functions of movement through fluids.
 This section addresses questions such as:
-	* What chemical cues are available to organisms such as bacteria? How does movement affect uptake and release of oxygen in blood cells?
+	* What metabolic resources and chemical cues are available to organisms such as bacteria?
+	* How does movement affect uptake and release of oxygen in blood cells?
 	* In what ways do increases or decreases in size of aquatic microorganisms alter constraints on oxygen and nutrient uptake?
 	* How does egg size and content affect fertilization success in aquatic environments?
 
