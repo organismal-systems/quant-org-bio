@@ -1,4 +1,4 @@
-# 🧭️  Using book content on your own computer, Part 1
+#  🏞️  Using book content on your own computer, Part 1
 
 The general expectation for this book is that most users will read the content online in the [GitHub pages version](https://organismal-systems.github.io/quant-org-bio/), and execute Jupyter notebooks with models online using [Binder](https://mybinder.org/).
 This is the most straighforward route, uses no resources on a local computer (or tablet/phone), and always points to uptodate implementations of content and code.

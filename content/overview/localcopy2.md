@@ -1,4 +1,4 @@
-# 🧭️  Using book content on your own computer, Part 2
+#  🏞️️  Using book content on your own computer, Part 2
 
 There are few situations in which is makes sense to download the entire book onto a local machine, unless you are contributing a new unit or making substantial editorial suggestions about an existing one[^cont].
 There are situations, for example in running a workshop or course based on book content, in which it may make sense to do this.
